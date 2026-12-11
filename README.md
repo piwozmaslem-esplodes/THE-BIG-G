@@ -1,16 +1,62 @@
-# React + Vite
+TEMPORARY!!!
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# THE BIG G
 
-Currently, two official plugins are available:
+**THE BIG G** is an educational quiz platform where users can test their knowledge, explore different subjects and learn new things.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- Multiple quiz categories.
+- Three difficulty levels: Easy, Medium and Hard.
+- Questions fetched from the Open Trivia Database API.
+- Instant feedback on submitted answers.
+- Statistics tracking and saved quiz results.
+- Responsive design for desktop and mobile devices.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologies
 
-## Expanding the ESLint configuration
+- React
+- JavaScript
+- Vite
+- React Router
+- CSS
+- Open Trivia Database API
+- LocalStorage
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Installation
+
+To run the project locally:
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/piwozmaslem-esplodes/THE-BIG-G.git
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd THE-BIG-G
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL displayed in the terminal.
+
+## API
+
+Questions are provided by [Open Trivia Database](https://opentdb.com/).
+
+## Author
+
+Created as a web development project.
