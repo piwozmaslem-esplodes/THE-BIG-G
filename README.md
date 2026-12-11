@@ -30,6 +30,13 @@ TEMPORARY!!!
 - Open Trivia Database API
 - LocalStorage
 
+## Lista uzytych bibliotek
+
+- **React**:   stworzenie aplikacji za pomoca komponentow.
+- **React DOM**:   wyswietlanie programu za pomoca przegladarki.
+- **React Router DOM**:   nawigacja pomiedzy podstronami .
+- **Vite**:   uruchomienie servera.
+
 ## Jak zainstalowac program
 
 Aby lokalnie wlaczyc program nalezy:
@@ -58,11 +65,33 @@ x - numer wyswietlony przez terminal
 
 [The Big G](https://the-big-g-six.vercel.app/).
 
+## Struktura folderu src projektu
+
+```text
+src/
+  components/
+    CourseCard.jsx
+    DifficultySelector.jsx
+    QuizView.jsx
+    QuestionCard.jsx
+    Layout.jsx
+    Navbar.jsx
+  data/
+    courses.js
+  hooks/
+    useQuestions.js
+  pages/
+    Home.jsx
+    Courses.jsx
+    Statistics.jsx
+  App.jsx
+  App.css
+  index.css
+  main.jsx
+```
+
 ## Wyglad Aplikacji
 
-<br>
-<br>
-<br>
 1.Przykladowy zrzut ekranu strony glownej:
 <img width="1250" height="900" alt="ss1" src="https://github.com/user-attachments/assets/0f582961-758c-4c5c-839b-6c1bf8485d68" />
 
@@ -78,4 +107,55 @@ x - numer wyswietlony przez terminal
 1.Przykladowy zrzut ekranu statystyk uzytkownika:
 <img width="1200" height="900" alt="ss3" src="https://github.com/user-attachments/assets/d9ccf281-a50a-4868-9811-bc5efdb31651" />
 
+# Komponenty
+
+## glowne komponenty
+
+**App.jsx**
+
+Główny komponent aplikacji. Odpowiada za konfigurację routingu i określa, która strona zostanie wyświetlona dla danego adresu URL.
+
+**Courses.jsx**
+
+Strona odpowiedzialna za wybór kategorii, poziomu trudności oraz przebieg quizu. Zarządza stanem wybranej kategorii i przekazuje dane do odpowiednich komponentów.
+
+**Home.jsx**
+
+Główna strona aplikacji sluzaca jako dashboard calej strony.
+
+**Statistics.jsx**
+
+Wyświetla zapisane wyniki użytkownika.
+
+<br>
+
+## Komponenty odpowiedzialne za wyglad strony
+
+**Layout.jsx**
+
+Wspólny układ stron. Zawiera nawigację, miejsce na aktualną stronę oraz stopkę.
+
+**Navbar.jsx**
+
+Odpowiada za nawigację pomiędzy stroną główną, kursami i statystykami. Wykorzystuje React Router.
+
+<br>
+
+## Komponenty wielokrotnego uzytku uzywane przez Courses.jsx
+
+**CourseCard.jsx**
+
+Wyświetla pojedynczą kategorię quizu. Dzięki wydzieleniu tego elementu można używać tego samego komponentu dla wielu kategorii.
+
+**DifficultySelector.jsx**
+
+Pozwala użytkownikowi wybrać poziom trudności pytań.
+
+**QuizView.jsx**
+
+Odpowiada za wyświetlanie quizu i obsługę jego przebiegu.
+
+**QuestionCard.jsx**
+
+Wyświetla pojedyncze pytanie oraz dostępne odpowiedzi.
 
