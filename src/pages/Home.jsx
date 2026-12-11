@@ -25,7 +25,7 @@ function Home() {
 
                 <div className="hero-image">
                     <img
-                        src="smart.jpeg"
+                        src="/smart.jpeg"
                         alt="A beautiful library full of books"
                     />
                 </div>
