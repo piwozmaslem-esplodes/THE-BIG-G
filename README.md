@@ -34,22 +34,48 @@ TEMPORARY!!!
 
 Aby lokalnie wlaczyc program nalezy:
 
-1. sklonowac repozytorium:
+1. sklonowac repozytorium:   
    git clone https://github.com/piwozmaslem-esplodes/THE-BIG-G.git
 
-2. wybrac sciezke:
+2. wybrac sciezke:   
    cd THE-BIG-G
 
-3. zainstalowac dependencies:
+3. zainstalowac dependencies:   
    npm install
 
-4. wlaczyc server:
+4. wlaczyc server:   
    npm run dev
 
-5. po skonczonych czynnosciach nalezy wejsc w link localhost wyswietlony w terminalu.
-➜  Local:   http://localhost:x/
+5. po skonczonych czynnosciach nalezy wejsc w link localhost wyswietlony w terminalu.   
+➜  Local:   http://localhost:x/   
 x - numer wyswietlony przez terminal
 
 ## API
 
 [Open Trivia Database](https://opentdb.com/).
+
+## Aktualna wersja aplikacji
+
+[The Big G](https://the-big-g-six.vercel.app/).
+
+## Wyglad Aplikacji
+
+<br>
+<br>
+<br>
+1.Przykladowy zrzut ekranu strony glownej:
+<img width="1250" height="900" alt="ss1" src="https://github.com/user-attachments/assets/0f582961-758c-4c5c-839b-6c1bf8485d68" />
+
+<br>
+<br>
+<br>
+1.Przykladowy zrzut ekranu wykonywanego kursu:
+<img width="1200" height="900" alt="ss2" src="https://github.com/user-attachments/assets/90211dc4-0474-4b11-a867-e56e22c1e006" />
+
+<br>
+<br>
+<br>
+1.Przykladowy zrzut ekranu statystyk uzytkownika:
+<img width="1200" height="900" alt="ss3" src="https://github.com/user-attachments/assets/d9ccf281-a50a-4868-9811-bc5efdb31651" />
+
+
