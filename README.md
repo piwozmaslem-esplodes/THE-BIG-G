@@ -2,18 +2,25 @@ TEMPORARY!!!
 
 # THE BIG G
 
-**THE BIG G** is an educational quiz platform where users can test their knowledge, explore different subjects and learn new things.
+**THE BIG G** to platforma sluzaca scisle do celow edukacyjnych. Zawiera ona quizy z roznych kategorii wiedzy,a takze mozliwosc sprawdzenia sie w rozrywkowych testach z wiedzy o grach video czy tez muzyce. Aplikacja polega na Open Trivia Database API, z ktorego czerpie szeroki zasob pytan z roznych dziedzin wiedzy.
 
-## Features
+## Aplikacja zawiera
 
-- Multiple quiz categories.
-- Three difficulty levels: Easy, Medium and Hard.
-- Questions fetched from the Open Trivia Database API.
-- Instant feedback on submitted answers.
-- Statistics tracking and saved quiz results.
-- Responsive design for desktop and mobile devices.
+- Strone glowna z wszelkimi madrymi cytatami na temat wiedzy.
+- Wygodna w uzytkowaniu nawigacje pomiedzy podstronami.
+- Szeroki zasob pytan z Open Trivia Database.
+- Integracje z local storage, przez ktora mozna zapisywac lokalnie statystyki
 
-## Technologies
+## Funkcjonalosc
+- Mozliwosc wybrania kategorii quizu, z osmiu roznych dziedzin.
+- Mozliwosc wyboru trudnosci pytan z kazdej dziedziny.
+- Mozliwosc sprawdzania postepu poprzez lokalnie zapisywane statystyki.
+- Mozliwosc zobaczenia podsumowania quizow
+- Obsluga bledow oraz wyjatkow.
+- Responsywny interfejs dostosowany do zarowno komputerow jak i telefonow.
+- Zabezpieczenie strony przed za dlugo ladujacym sie/niedzialajacym API.
+
+## Lista uzytych technologii
 
 - React
 - JavaScript
@@ -23,40 +30,26 @@ TEMPORARY!!!
 - Open Trivia Database API
 - LocalStorage
 
-## Installation
+## Jak zainstalowac program
 
-To run the project locally:
+Aby lokalnie wlaczyc program nalezy:
 
-1. Clone the repository:
-
-   ```bash
+1. sklonowac repozytorium:
    git clone https://github.com/piwozmaslem-esplodes/THE-BIG-G.git
-   ```
 
-2. Navigate to the project directory:
-
-   ```bash
+2. wybrac sciezke:
    cd THE-BIG-G
-   ```
 
-3. Install dependencies:
-
-   ```bash
+3. zainstalowac dependencies:
    npm install
-   ```
 
-4. Start the development server:
-
-   ```bash
+4. wlaczyc server:
    npm run dev
-   ```
 
-5. Open the local URL displayed in the terminal.
+5. po skonczonych czynnosciach nalezy wejsc w link localhost wyswietlony w terminalu.
+➜  Local:   http://localhost:x/
+x - numer wyswietlony przez terminal
 
 ## API
 
-Questions are provided by [Open Trivia Database](https://opentdb.com/).
-
-## Author
-
-Created as a web development project.
+[Open Trivia Database](https://opentdb.com/).
